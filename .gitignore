@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Lock files (except if you want to commit them - pnpm is strict about this)
+# pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+out/
+
+# Environment files (NUNCA subas credenciales)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
